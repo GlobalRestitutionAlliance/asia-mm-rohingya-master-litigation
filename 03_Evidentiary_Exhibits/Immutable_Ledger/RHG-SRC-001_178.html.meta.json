@@ -1,0 +1,12 @@
+{
+ "source_id": "RHG-SRC-001",
+ "url": "https://www.icj-cij.org/case/178",
+ "final_url": "https://www.icj-cij.org/case/178",
+ "status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 261473,
+ "sha256": "f7fd802308a5d3eb3a73d30f12360cd4965c461fd3bdd08e410814b36a9c7fe2",
+ "captured_at": "2026-12-28T19:52:15Z",
+ "custodian": "GRA Maintainer Council",
+ "authentication": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+}

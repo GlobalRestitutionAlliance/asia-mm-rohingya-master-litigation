@@ -1,0 +1,42 @@
+# Vector index — SKELETONS derived 1:1 from README historical anchors.
+# Zero asserted content: every vector is PENDING_PRIMARY_SOURCE with a null
+# source hash. Vectors upgrade only via Phase F capture + Phase G citation
+# population under the NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT rule.
+campaign: asia-mm-rohingya-master-litigation
+generated_at: 2026-12-28T19:52:15Z
+vectors:
+  - vector_id: RHG-VEC-0001
+    title: "1978, 1991 and 2014-15 census/registration exclusion regimes (verify)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: RHG-VEC-0002
+    title: "2012 and 2016-17 'clearance' operations and mass flight to Bangladesh (verify)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: RHG-VEC-0003
+    title: "2017 ICJ (The Gambia v. Myanmar) provisional measures under the Genocide Convention"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: RHG-VEC-0004
+    title: "2021 coup and compounded statelessness (verify)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: RHG-VEC-0005
+    title: "Camp conditions, repatriation deals and 2023-2026 developments (USER_REPORTED_PENDING_VERIFICATION)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"

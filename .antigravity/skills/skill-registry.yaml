@@ -1,0 +1,8 @@
+# Skill registry — ACTIVE_SCAFFOLD entries only.
+campaign: asia-mm-rohingya-master-litigation
+generated_at: 2026-12-28T19:52:15Z
+skills:
+  - id: "genocide-convention-provisional-measures-tracking"
+    status: ACTIVE_SCAFFOLD
+  - id: "un-hrc-myanmar-report-mining"
+    status: ACTIVE_SCAFFOLD

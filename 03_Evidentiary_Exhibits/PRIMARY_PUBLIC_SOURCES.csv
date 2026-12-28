@@ -1,5 +1,3 @@
 source_id,portal_name,url,type,status,notes
-ASIA-MM-ROHI-SRC-001,"UN OHCHR Myanmar (HRCM) reports",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
-ASIA-MM-ROHI-SRC-002,"ICJ Gambia case records",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
-ASIA-MM-ROHI-SRC-003,"Bangladesh camp administration data (verify)",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
-ASIA-MM-ROHI-SRC-004,"Fortify Rights/HRW reporting (corroboration)",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
+RHG-SRC-001,"ICJ — Application of the Genocide Convention (The Gambia v. Myanmar), Case No. 178",https://www.icj-cij.org/case/178,tribunal-case-page,CAPTURED_OK,RHG-SRC-001_178.html sha256=f7fd802308a5d3eb… PUBLIC_CAPTURE_UNAUTHENTICATED
+RHG-SRC-002,"ICJ — Order of 23 January 2020 (Provisional Measures), full text PDF",https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/178/178-20200123-ORD-01-00-EN.pdf,tribunal-order-pdf,CAPTURE_FAILED,HTTP -1; browser-relay retry queue (Phase F policy)
