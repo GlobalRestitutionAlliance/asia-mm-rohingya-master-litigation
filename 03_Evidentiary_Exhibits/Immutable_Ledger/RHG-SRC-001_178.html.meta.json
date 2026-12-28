@@ -5,8 +5,11 @@
  "status": 200,
  "content_type": "text/html; charset=utf-8",
  "bytes": 261473,
- "sha256": "f7fd802308a5d3eb3a73d30f12360cd4965c461fd3bdd08e410814b36a9c7fe2",
+ "sha256": "8c079b4dc464ebfb8917ba0dc8092bc60d30c637bf2580fb0ef08c87271a39d7",
  "captured_at": "2026-12-28T19:52:15Z",
  "custodian": "GRA Maintainer Council",
- "authentication": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+ "authentication": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+ "raw_capture_sha256": "f7fd802308a5d3eb3a73d30f12360cd4965c461fd3bdd08e410814b36a9c7fe2",
+ "line_normalized": "CRLF->LF for git text normalization; raw hash preserved",
+ "normalized_at": "2026-12-28T19:58:18Z"
 }
